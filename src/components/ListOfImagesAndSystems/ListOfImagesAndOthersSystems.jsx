@@ -6,6 +6,12 @@ const ListOfImagesAndOthersSystems = [
         systemAddress: 'https://www.sou.pe.gov.br/PORTALV2/#/',
     },
     {
+        image:'consigfacilBlueLogo.png',
+        imageTitle:' Sistema de gestão de consignações em folha de pagamento do Governo do Estado de Pernambuco',
+        systemName:'PECONSIG',
+        systemAddress: 'https://peconsig.pe.gov.br/index_servidor.php',
+    },
+    {
         image:'logoContraCheque.png',
         imageTitle:'Sistema de contra-cheque do Governo de Pernambuco',
         systemName:'CONTRA-CHEQUE',

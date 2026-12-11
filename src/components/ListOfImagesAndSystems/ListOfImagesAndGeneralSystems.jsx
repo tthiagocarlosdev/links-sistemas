@@ -12,22 +12,28 @@ const ListOfImagesAndSystems = [
         systemAddress: 'https://spp.pc.pe.gov.br/#/controle',
     },
     {
+        image:'brasaoPcpeFundoBranco_350x350.png',
+        imageTitle:'Formulário Nacional de Avaliação de Risco',
+        systemName:'FONAR',
+        systemAddress: 'https://fonardigital.pc.pe.gov.br/ords/r/pcpe/fonar-digital/login?session=16449563146007',
+    },
+    {
         image:'logoSeiAzul.png',
         imageTitle:'Sistema Eletrônico de Informações',
         systemName:'SEI',
         systemAddress: 'https://sei.pe.gov.br/sip/login.php?sigla_orgao_sistema=GOVPE&sigla_sistema=SEI',
     },
     {
-        image:'logoPje.png',
-        imageTitle:'Processo Judicial Eletrônico',
-        systemName:'PJE',
-        systemAddress: 'https://pje.tjpe.jus.br/1g/login.seam',
-    },
-    {
         image:'brasaoPcpeFundoBranco_350x350.png',
         imageTitle:'Site do SOGo.PE by ATI',
         systemName:'SOGo',
         systemAddress: 'https://sogo.policiacivil.pe.gov.br/SOGo/',
+    },
+    {
+        image:'logoPje.png',
+        imageTitle:'Processo Judicial Eletrônico',
+        systemName:'PJE',
+        systemAddress: 'https://pje.tjpe.jus.br/1g/login.seam',
     },
     {
         image:'logoPcpeVirtual.png',

@@ -1,7 +1,8 @@
 {
   "files": {
     "main.css": "/links-sistemas/static/css/main.3c15fa6c.css",
-    "main.js": "/links-sistemas/static/js/main.b3ae2d0e.js",
+    "main.js": "/links-sistemas/static/js/main.348a983f.js",
+    "static/media/consigfacilBlueLogo.png": "/links-sistemas/static/media/consigfacilBlueLogo.38b24e5c9a8b11457c21.png",
     "static/media/brasaoPcpeFundoBranco_350x350.png": "/links-sistemas/static/media/brasaoPcpeFundoBranco_350x350.d040b759a8670441e744.png",
     "static/media/brasaoPcpeFundoPretoContornoBranco_350x350.png": "/links-sistemas/static/media/brasaoPcpeFundoPretoContornoBranco_350x350.37e20c621bea7c9c9e98.png",
     "static/media/logoRuscker.png": "/links-sistemas/static/media/logoRuscker.cec144946e138f39f78c.png",
@@ -43,10 +44,10 @@
     "index.html": "/links-sistemas/index.html",
     "static/media/circle-arrow-up-solid.svg": "/links-sistemas/static/media/circle-arrow-up-solid.52e210ec10e2ae4132017c618127958a.svg",
     "main.3c15fa6c.css.map": "/links-sistemas/static/css/main.3c15fa6c.css.map",
-    "main.b3ae2d0e.js.map": "/links-sistemas/static/js/main.b3ae2d0e.js.map"
+    "main.348a983f.js.map": "/links-sistemas/static/js/main.348a983f.js.map"
   },
   "entrypoints": [
     "static/css/main.3c15fa6c.css",
-    "static/js/main.b3ae2d0e.js"
+    "static/js/main.348a983f.js"
   ]
 }

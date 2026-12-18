@@ -27,13 +27,13 @@ const ListOfImagesAndDtiSystems = [
         image:'logoRelatorioDeServicosExternos.png',
         imageTitle:'Relatório de Serviços Externos',
         systemName:'RELATÓRIO',
-        systemAddress: 'https://tthiagocarlosdev.github.io/projects_website/projetos/relatorio_de_servicos_externos/index.html',
+        systemAddress: 'https://tthiagocarlosdev.github.io/tctools/projetos/relatorio_de_servicos_externos/index.html',
     },
     {
         image:'logoTesteDeImpressora.png',
         imageTitle:'Pagina para imprimir teste de impressora.',
         systemName:'Teste de impressora',
-        systemAddress: 'https://tthiagocarlosdev.github.io/projects_website/projetos/teste_de_impressora/index.html',
+        systemAddress: 'https://tthiagocarlosdev.github.io/tctools/projetos/teste_de_impressora/index.html',
     },
     {
         image:'logoPcpeBrasaoMidnightBlueFundoBranco.png',
@@ -45,7 +45,7 @@ const ListOfImagesAndDtiSystems = [
         image:'enderecosETelefonesPcpe.png',
         imageTitle:'Endereços e Telefones PCPE',
         systemName:'Endereços e Telefones',
-        systemAddress: 'https://tthiagocarlosdev.github.io/projects_website/projetos/telefones_enderecos_pcpe/index.html',
+        systemAddress: 'https://tthiagocarlosdev.github.io/tctools/projetos/telefones_enderecos_pcpe/index.html',
     },
     {
         image:'logoPfsense.png',
